@@ -1,0 +1,12 @@
+import statistics as stats
+
+# Example dataset
+data = [10, 30, 50, 70, 90]
+
+# Calculate mean and standard deviation
+mean = stats.mean(data)
+sd = stats.stdev(data)
+
+print("Data:", data)
+print("Mean:", mean)
+print("Standard Deviation:", sd)
